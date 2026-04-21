@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  font-family: Inter;
+  color: white;
+  background: black;
+}
+
+.bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url("background.jpg") center/cover no-repeat;
+  filter: brightness(0.5) blur(2px);
+  z-index: -2;
+}
+
+.navbar {
+  padding: 20px;
+  font-family: 'Playfair Display';
+  font-size: 22px;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-family: 'Playfair Display';
+  font-size: 40px;
+}
+
+/* Container for the section */
+.cuisine {
+  padding: 40px;
+  position: relative; /* Needed to position arrows */
+}
+
+.cuisine h2 {
+  font-family: 'Playfair Display';
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* THE SWIPE GRID */
+.grid-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.grid {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  scroll-behavior: smooth; /* Smooth sliding animation */
+  scroll-snap-type: x mandatory;
+  padding: 10px;
+  /* Hide scrollbar */
+  scrollbar-width: none; 
+}
+
+.grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* THE TALL CARDS */
+.card {
+  flex: 0 0 280px; /* Vertical width */
+  height: 420px;   /* Vertical length */
+  scroll-snap-align: start;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 85%;
+  object-fit: cover;
+  border-radius: 20px; /* Rounder corners */
+}
+
+.card p {
+  text-align: left;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* SWIPE BUTTONS */
+.nav-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  backdrop-filter: blur(5px);
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* MODAL STYLES (Keep as is) */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  z-index: 100;
+}
+
+.modal-content {
+  background: #1c1c1c;
+  width: 60%;
+  margin: 5% auto;
+  padding: 30px;
+  border-radius: 12px;
+  font-family: Inter;
+  line-height: 1.6;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}

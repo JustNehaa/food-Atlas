@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Atlas</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<nav class="navbar">
+  <h1>🍷 Food Atlas</h1>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>A cinematic food journey</h2>
+    <p>Click any dish to explore its recipe, tips, and cooking story.</p>
+  </div>
+</section>
+
+<main>
+
+  <section class="cuisine">
+    <h2>French Cuisine</h2>
+    <div class="grid-wrapper">
+      <button class="nav-btn prev" onclick="scrollGrid(this, -1)">❮</button>
+      <div class="grid">
+        <div class="card" onclick="openRecipe('french-ratatouille')">
+          <img src="french-ratatouille.jpg" alt="Ratatouille">
+          <p>Ratatouille</p>
+        </div>
+        <div class="card" onclick="openRecipe('french-coq-au-vin')">
+          <img src="french-coq-au-vin.jpg" alt="Coq au Vin">
+          <p>Coq au Vin</p>
+        </div>
+        <div class="card" onclick="openRecipe('french-onion-soup')">
+          <img src="french-onion-soup.jpg" alt="Onion Soup">
+          <p>Onion Soup</p>
+        </div>
+        <div class="card" onclick="openRecipe('french-boeuf-bourguignon')">
+          <img src="french-boeuf-bourguignon.jpg" alt="Boeuf Bourguignon">
+          <p>Boeuf Bourguignon</p>
+        </div>
+        <div class="card" onclick="openRecipe('french-creme-brulee')">
+          <img src="french-creme-brulee.jpg" alt="Crème Brûlée">
+          <p>Crème Brûlée</p>
+        </div>
+      </div>
+      <button class="nav-btn next" onclick="scrollGrid(this, 1)">❯</button>
+    </div>
+  </section>
+
+  <section class="cuisine">
+    <h2>Italian Cuisine</h2>
+    <div class="grid-wrapper">
+      <button class="nav-btn prev" onclick="scrollGrid(this, -1)">❮</button>
+      <div class="grid">
+        <div class="card" onclick="openRecipe('italian-carbonara')">
+          <img src="italian-carbonara.jpg" alt="Carbonara">
+          <p>Carbonara</p>
+        </div>
+        <div class="card" onclick="openRecipe('italian-margherita-pizza')">
+          <img src="italian-margherita-pizza.jpg" alt="Margherita Pizza">
+          <p>Margherita Pizza</p>
+        </div>
+        <div class="card" onclick="openRecipe('italian-risotto-funghi')">
+          <img src="italian-risotto-funghi.jpg" alt="Risotto Funghi">
+          <p>Risotto Funghi</p>
+        </div>
+        <div class="card" onclick="openRecipe('italian-lasagna-bianca')">
+          <img src="italian-lasagna-bianca.jpg" alt="Lasagna Bianca">
+          <p>Lasagna Bianca</p>
+        </div>
+        <div class="card" onclick="openRecipe('italian-tiramisu')">
+          <img src="italian-tiramisu.jpg" alt="Tiramisu">
+          <p>Tiramisu</p>
+        </div>
+      </div>
+      <button class="nav-btn next" onclick="scrollGrid(this, 1)">❯</button>
+    </div>
+  </section>
+
+  <section class="cuisine">
+    <h2>Japanese Cuisine</h2>
+    <div class="grid-wrapper">
+      <button class="nav-btn prev" onclick="scrollGrid(this, -1)">❮</button>
+      <div class="grid">
+        <div class="card" onclick="openRecipe('japanese-dragon-roll')">
+          <img src="japanese-dragon-roll.jpg" alt="Dragon Roll">
+          <p>Dragon Roll</p>
+        </div>
+        <div class="card" onclick="openRecipe('japanese-katsu-curry')">
+          <img src="japanese-katsu-curry.jpg" alt="Katsu Curry">
+          <p>Katsu Curry</p>
+        </div>
+        <div class="card" onclick="openRecipe('japanese-shoyu-ramen')">
+          <img src="japanese-shoyu-ramen.jpg" alt="Shoyu Ramen">
+          <p>Shoyu Ramen</p>
+        </div>
+        <div class="card" onclick="openRecipe('japanese-tempura')">
+          <img src="japanese-tempura.jpg" alt="Tempura">
+          <p>Tempura</p>
+        </div>
+        <div class="card" onclick="openRecipe('japanese-matcha-mochi')">
+          <img src="japanese-matcha-mochi.jpg" alt="Matcha Mochi">
+          <p>Matcha Mochi</p>
+        </div>
+      </div>
+      <button class="nav-btn next" onclick="scrollGrid(this, 1)">❯</button>
+    </div>
+  </section>
+
+  <section class="cuisine">
+    <h2>Mexican Cuisine</h2>
+    <div class="grid-wrapper">
+      <button class="nav-btn prev" onclick="scrollGrid(this, -1)">❮</button>
+      <div class="grid">
+        <div class="card" onclick="openRecipe('mexican-tacos-al-pastor')">
+          <img src="mexican-tacos-al-pastor.jpg" alt="Tacos al Pastor">
+          <p>Tacos al Pastor</p>
+        </div>
+        <div class="card" onclick="openRecipe('mexican-chiles-en-nogada')">
+          <img src="mexican-chiles-en-nogada.jpg" alt="Chiles en Nogada">
+          <p>Chiles en Nogada</p>
+        </div>
+        <div class="card" onclick="openRecipe('mexican-enchiladas-verdes')">
+          <img src="mexican-enchiladas-verdes.jpg" alt="Enchiladas Verdes">
+          <p>Enchiladas Verdes</p>
+        </div>
+        <div class="card" onclick="openRecipe('mexican-elote')">
+          <img src="mexican-elote.jpg" alt="Elote">
+          <p>Elote</p>
+        </div>
+        <div class="card" onclick="openRecipe('mexican-churros')">
+          <img src="mexican-churros.jpg" alt="Churros">
+          <p>Churros</p>
+        </div>
+      </div>
+      <button class="nav-btn next" onclick="scrollGrid(this, 1)">❯</button>
+    </div>
+  </section>
+
+  <section class="cuisine">
+    <h2>Indian Cuisine</h2>
+    <div class="grid-wrapper">
+      <button class="nav-btn prev" onclick="scrollGrid(this, -1)">❮</button>
+      <div class="grid">
+        <div class="card" onclick="openRecipe('indian-butter-chicken')">
+          <img src="indian-butter-chicken.jpg" alt="Butter Chicken">
+          <p>Butter Chicken</p>
+        </div>
+        <div class="card" onclick="openRecipe('indian-palak-paneer')">
+          <img src="indian-palak-paneer.jpg" alt="Palak Paneer">
+          <p>Palak Paneer</p>
+        </div>
+        <div class="card" onclick="openRecipe('indian-biryani')">
+          <img src="indian-biryani.jpg" alt="Biryani">
+          <p>Biryani</p>
+        </div>
+        <div class="card" onclick="openRecipe('indian-dal-makhani')">
+          <img src="indian-dal-makhani.jpg" alt="Dal Makhani">
+          <p>Dal Makhani</p>
+        </div>
+        <div class="card" onclick="openRecipe('indian-gulab-jamun')">
+          <img src="indian-gulab-jamun.jpg" alt="Gulab Jamun">
+          <p>Gulab Jamun</p>
+        </div>
+      </div>
+      <button class="nav-btn next" onclick="scrollGrid(this, 1)">❯</button>
+    </div>
+  </section>
+
+</main>
+
+<div class="bg-overlay"></div>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeRecipe()">×</span>
+    <h2 id="title"></h2>
+    <div id="recipe-body">
+      <p id="text" style="white-space: pre-line;"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
